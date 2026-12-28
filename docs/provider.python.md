@@ -4,7 +4,9 @@
 
 ### TimeProvider <a name="TimeProvider" id="@cdktn/provider-time.provider.TimeProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs time}.
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs | time}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-time.provider.TimeProvider.Initializer"></a>
 
@@ -50,7 +52,7 @@ Must be unique amongst siblings in the same scope
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs#alias TimeProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs#alias | TimeProvider#alias}
 
 ---
 
@@ -288,7 +290,7 @@ The construct id used in the generated config for the TimeProvider to import.
 
 The id of the existing TimeProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -482,7 +484,7 @@ alias: str
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs#alias TimeProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs#alias | TimeProvider#alias}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### Rotating <a name="Rotating" id="@cdktn/provider-time.rotating.Rotating"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating time_rotating}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating | time_rotating}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-time.rotating.Rotating.Initializer"></a>
 
@@ -580,7 +582,7 @@ The construct id used in the generated config for the Rotating to import.
 
 The id of the existing Rotating that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1167,7 +1169,7 @@ Rfc3339 *string
 
 Base timestamp in [RFC3339](https://datatracker.ietf.org/doc/html/rfc3339#section-5.8) format (see [RFC3339 time string](https://tools.ietf.org/html/rfc3339#section-5.8) e.g., `YYYY-MM-DDTHH:MM:SSZ`). Defaults to the current time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rfc3339 Rotating#rfc3339}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rfc3339 | Rotating#rfc3339}
 
 ---
 
@@ -1183,7 +1185,7 @@ Number of days to add to the base timestamp to configure the rotation timestamp.
 
 When the current time has passed the rotation timestamp, the resource will trigger recreation. At least one of the 'rotation_' arguments must be configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_days Rotating#rotation_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_days | Rotating#rotation_days}
 
 ---
 
@@ -1199,7 +1201,7 @@ Number of hours to add to the base timestamp to configure the rotation timestamp
 
 When the current time has passed the rotation timestamp, the resource will trigger recreation. At least one of the 'rotation_' arguments must be configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_hours Rotating#rotation_hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_hours | Rotating#rotation_hours}
 
 ---
 
@@ -1215,7 +1217,7 @@ Number of minutes to add to the base timestamp to configure the rotation timesta
 
 When the current time has passed the rotation timestamp, the resource will trigger recreation. At least one of the 'rotation_' arguments must be configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_minutes Rotating#rotation_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_minutes | Rotating#rotation_minutes}
 
 ---
 
@@ -1231,7 +1233,7 @@ Number of months to add to the base timestamp to configure the rotation timestam
 
 When the current time has passed the rotation timestamp, the resource will trigger recreation. At least one of the 'rotation_' arguments must be configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_months Rotating#rotation_months}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_months | Rotating#rotation_months}
 
 ---
 
@@ -1245,7 +1247,7 @@ RotationRfc3339 *string
 
 Configure the rotation timestamp with an [RFC3339](https://datatracker.ietf.org/doc/html/rfc3339#section-5.8) format of the offset timestamp. When the current time has passed the rotation timestamp, the resource will trigger recreation. At least one of the 'rotation_' arguments must be configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_rfc3339 Rotating#rotation_rfc3339}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_rfc3339 | Rotating#rotation_rfc3339}
 
 ---
 
@@ -1261,7 +1263,7 @@ Number of years to add to the base timestamp to configure the rotation timestamp
 
 When the current time has passed the rotation timestamp, the resource will trigger recreation. At least one of the 'rotation_' arguments must be configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_years Rotating#rotation_years}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#rotation_years | Rotating#rotation_years}
 
 ---
 
@@ -1277,7 +1279,7 @@ Arbitrary map of values that, when changed, will trigger a new base timestamp va
 
 These conditions recreate the resource in addition to other rotation arguments. See [the main provider documentation](../index.md) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#triggers Rotating#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/time/0.14.2/docs/resources/rotating#triggers | Rotating#triggers}
 
 ---
 
